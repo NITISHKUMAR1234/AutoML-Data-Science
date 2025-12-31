@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Auto Insights</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+    .insight { background:#f5f5f5; padding:10px; margin-bottom:6px; border-radius:6px; }
+    .chart { margin-top: 20px; }
+  </style>
+</head>
+<body>
+
+<h2>📊 AI-Generated Insights</h2>
+
+{% for i in insights %}
+<div class="insight">✔ {{ i }}</div>
+{% endfor %}
+
+<h2>📈 Visuals</h2>
+
+{% for c in charts %}
+<div class="chart">{{ c|safe }}</div>
+{% endfor %}
+
+</body>
+</html>
